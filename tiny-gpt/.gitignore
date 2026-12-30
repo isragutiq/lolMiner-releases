@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Your own text stays out of git (remove these lines if you do want to commit it).
+data/raw/*
+!data/raw/.gitkeep
+data/extra/*
+!data/extra/.gitkeep
+
+# Everything the scripts generate. data/sft/chat.jsonl is kept: step 5 regenerates it identically.
+data/processed/
+data/smoke/
+checkpoints/*
+!checkpoints/.gitkeep
